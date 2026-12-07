@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://dfp1kgpttoth1"]
+
+[ext_resource type="Texture2D" uid="uid://delyqlydbki8n" path="res://assets/Escena.png" id="1_cdbbl"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_8w0r3"]
+
+[node name="mundo" type="Node2D" unique_id=357806163]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1556602369]
+texture = ExtResource("1_cdbbl")
+centered = false
+
+[node name="CharacterBody2D" type="CharacterBody2D" parent="." unique_id=805269109]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="CharacterBody2D" unique_id=1525250670]
+sprite_frames = SubResource("SpriteFrames_8w0r3")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CharacterBody2D" unique_id=11970014]
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=120064186]
