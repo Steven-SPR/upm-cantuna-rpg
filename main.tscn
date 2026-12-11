@@ -1,0 +1,80 @@
+[gd_scene format=3 uid="uid://b545bfdo1nh35"]
+
+[ext_resource type="Script" uid="uid://cfq27w5d0twfe" path="res://main.gd" id="1_h2yge"]
+[ext_resource type="PackedScene" uid="uid://dejk6ugrqiugm" path="res://atrio/atrio.tscn" id="2_1bvp3"]
+[ext_resource type="Script" uid="uid://d38t2uyogyxlv" path="res://ui/dialogue_box.gd" id="3_lquwl"]
+
+[node name="Main" type="Node2D" unique_id=792715736]
+script = ExtResource("1_h2yge")
+
+[node name="Atrio" parent="." unique_id=1762081998 instance=ExtResource("2_1bvp3")]
+unique_name_in_owner = true
+
+[node name="UI" type="CanvasLayer" parent="." unique_id=1368340452]
+layer = 10
+
+[node name="DialogueBox" type="Control" parent="UI" unique_id=1074718587]
+unique_name_in_owner = true
+layout_mode = 3
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -90.0
+grow_horizontal = 2
+grow_vertical = 0
+script = ExtResource("3_lquwl")
+
+[node name="ColorRect" type="ColorRect" parent="UI/DialogueBox" unique_id=20713664]
+layout_mode = 0
+offset_right = 640.0
+offset_bottom = 90.0
+color = Color(0, 0, 0, 0.2)
+
+[node name="NameLabel" type="Label" parent="UI/DialogueBox" unique_id=1953699464]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 16.0
+offset_top = 8.0
+offset_right = 216.0
+offset_bottom = 32.0
+
+[node name="TextLabel" type="RichTextLabel" parent="UI/DialogueBox" unique_id=1898727539]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = -1
+offset_left = 16.0
+offset_top = 34.0
+offset_right = 576.0
+offset_bottom = 82.0
+grow_horizontal = 2
+grow_vertical = 0
+
+[node name="NextIcon" type="Label" parent="UI/DialogueBox" unique_id=944310736]
+unique_name_in_owner = true
+layout_mode = 0
+offset_left = 600.0
+offset_top = 60.0
+offset_right = 624.0
+offset_bottom = 84.0
+text = "▼"
+
+[node name="Fade" type="ColorRect" parent="UI" unique_id=1276497912]
+unique_name_in_owner = true
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0, 0, 0, 1)
+
+[node name="CardLabel" type="Label" parent="UI" unique_id=1198829386]
+unique_name_in_owner = true
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+horizontal_alignment = 1
+vertical_alignment = 1
+autowrap_mode = 2

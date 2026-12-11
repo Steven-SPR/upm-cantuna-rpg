@@ -7,4 +7,4 @@ func _ready() -> void:
 	boton_jugar.grab_focus()
 
 func _al_presionar_jugar() -> void:
-	get_tree().change_scene_to_file("res://escenas/mundo.tscn")
+	get_tree().change_scene_to_file("res://main.tscn")

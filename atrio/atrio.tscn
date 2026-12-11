@@ -1,0 +1,254 @@
+[gd_scene format=3 uid="uid://dejk6ugrqiugm"]
+
+[ext_resource type="Script" uid="uid://bqi0ji1v80bp6" path="res://atrio/atrio.gd" id="1_necns"]
+[ext_resource type="Texture2D" uid="uid://delyqlydbki8n" path="res://assets/Escena.png" id="2_buxma"]
+[ext_resource type="Script" uid="uid://c5ma1d0lhoyn8" path="res://atrio/stone_pile.gd" id="3_r2527"]
+[ext_resource type="Script" uid="uid://4lxqtqe0vuc3" path="res://atrio/atrio_zone.gd" id="4_mpk5o"]
+[ext_resource type="Script" uid="uid://3pfnrdjhc4a7" path="res://atrio/bonfire.gd" id="5_buxma"]
+[ext_resource type="Script" uid="uid://t6cnh61k5jou" path="res://atrio/Cantuna.gd" id="5_k7tf0"]
+[ext_resource type="Texture2D" uid="uid://brje05g3s4sjt" path="res://assets/caminar_abajo.png" id="7_83u45"]
+[ext_resource type="Texture2D" uid="uid://b8rah8qg6jx6g" path="res://assets/caminar_izquierda.png" id="8_ck4dl"]
+[ext_resource type="Texture2D" uid="uid://e2lg5yf116we" path="res://assets/caminar_derecha.png" id="9_k35u7"]
+[ext_resource type="Texture2D" uid="uid://ccb81m6341gqt" path="res://assets/caminar_arriba.png" id="10_fif5p"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_fif5p"]
+size = Vector2(492, 390)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_h4t55"]
+size = Vector2(143, 179.5)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_w7mgy"]
+size = Vector2(35, 51)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ydnqi"]
+size = Vector2(26, 30)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jh10v"]
+atlas = ExtResource("7_83u45")
+region = Rect2(0, 0, 96, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_jcqeh"]
+atlas = ExtResource("7_83u45")
+region = Rect2(96, 0, 96, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kckb2"]
+atlas = ExtResource("7_83u45")
+region = Rect2(192, 0, 96, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5bxjq"]
+atlas = ExtResource("8_ck4dl")
+region = Rect2(0, 0, 96, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kpmgh"]
+atlas = ExtResource("8_ck4dl")
+region = Rect2(96, 0, 96, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6r2j4"]
+atlas = ExtResource("8_ck4dl")
+region = Rect2(192, 0, 96, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kxf8l"]
+atlas = ExtResource("9_k35u7")
+region = Rect2(0, 0, 96, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_t2cpl"]
+atlas = ExtResource("9_k35u7")
+region = Rect2(96, 0, 96, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xulgr"]
+atlas = ExtResource("9_k35u7")
+region = Rect2(192, 0, 96, 96)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7oex1"]
+atlas = ExtResource("10_fif5p")
+region = Rect2(0, 0, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4vydk"]
+atlas = ExtResource("10_fif5p")
+region = Rect2(48, 0, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_txhqv"]
+atlas = ExtResource("10_fif5p")
+region = Rect2(96, 0, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mb57o"]
+atlas = ExtResource("10_fif5p")
+region = Rect2(144, 0, 48, 48)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_gohou"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_jh10v")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_jcqeh")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_kckb2")
+}],
+"loop": 1,
+"name": &"walk_down",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5bxjq")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_kpmgh")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6r2j4")
+}],
+"loop": 1,
+"name": &"walk_left",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_kxf8l")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_t2cpl")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_xulgr")
+}],
+"loop": 1,
+"name": &"walk_right",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7oex1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_4vydk")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_txhqv")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_mb57o")
+}],
+"loop": 1,
+"name": &"walk_up",
+"speed": 8.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_cd40g"]
+
+[node name="atrio" type="Node2D" unique_id=1762081998]
+script = ExtResource("1_necns")
+
+[node name="ground" type="Sprite2D" parent="." unique_id=1109829697]
+light_mask = 0
+position = Vector2(1377, 768)
+texture = ExtResource("2_buxma")
+
+[node name="NightTint" type="CanvasModulate" parent="." unique_id=1785062976]
+
+[node name="StonePile" type="Area2D" parent="." unique_id=1622801688]
+position = Vector2(930, 1028)
+collision_layer = 2
+script = ExtResource("3_r2527")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StonePile" unique_id=1970206951]
+position = Vector2(-68, -13)
+shape = SubResource("RectangleShape2D_fif5p")
+
+[node name="ColorRect" type="ColorRect" parent="StonePile" unique_id=1554807050]
+offset_left = 59.0
+offset_top = -73.0
+offset_right = 139.0
+offset_bottom = -33.0
+color = Color(0.2469503, 0.2469503, 0.2469503, 1)
+
+[node name="AtrioZone" type="Area2D" parent="." unique_id=1732958330]
+position = Vector2(1285, 824)
+collision_layer = 2
+script = ExtResource("4_mpk5o")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="AtrioZone" unique_id=982560082]
+position = Vector2(70.5, -89.25)
+shape = SubResource("RectangleShape2D_h4t55")
+
+[node name="Bonfire" type="Area2D" parent="." unique_id=1126563980]
+position = Vector2(2251, 681)
+collision_layer = 2
+script = ExtResource("5_buxma")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Bonfire" unique_id=1099225292]
+position = Vector2(19, 25)
+shape = SubResource("RectangleShape2D_w7mgy")
+
+[node name="Flame" type="Node2D" parent="Bonfire" unique_id=1406741526]
+position = Vector2(20, 25)
+
+[node name="Friar" type="Node2D" parent="." unique_id=966859444]
+position = Vector2(377, 847)
+
+[node name="ColorRect" type="ColorRect" parent="Friar" unique_id=1217499887]
+offset_left = 1.0
+offset_top = 2.0
+offset_right = 61.0
+offset_bottom = 65.0
+
+[node name="Devil" type="Node2D" parent="." unique_id=35105056]
+position = Vector2(2247, 738)
+
+[node name="ColorRect" type="ColorRect" parent="Devil" unique_id=18558328]
+offset_right = 82.0
+offset_bottom = 84.0
+
+[node name="Cantuna" type="CharacterBody2D" parent="." unique_id=295637790]
+position = Vector2(1378, 357)
+script = ExtResource("5_k7tf0")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Cantuna" unique_id=2105385061]
+position = Vector2(-1, -6)
+shape = SubResource("RectangleShape2D_ydnqi")
+
+[node name="PromptLabel" type="Label" parent="Cantuna" unique_id=726651526]
+offset_right = 40.0
+offset_bottom = 23.0
+
+[node name="Camera2D" type="Camera2D" parent="Cantuna" unique_id=138337878]
+
+[node name="Visual" type="Node2D" parent="Cantuna" unique_id=1253264785]
+
+[node name="Body" type="AnimatedSprite2D" parent="Cantuna/Visual" unique_id=1159842950]
+position = Vector2(0, -35)
+sprite_frames = SubResource("SpriteFrames_gohou")
+animation = &"walk_down"
+frame_progress = 0.88168126
+
+[node name="CarriedStone" type="Polygon2D" parent="Cantuna/Visual" unique_id=521952777]
+position = Vector2(238, -7)
+polygon = PackedVector2Array(-212.4, -41.199997, -218, 8.400002, -177.19998, 8.400002, -202, -8)
+uv = PackedVector2Array(-212.4, -41.199997, -218, 8.400002, -177.19998, 8.400002, -177.19998, -39.599995)
+
+[node name="InteractionDetector" type="Area2D" parent="Cantuna" unique_id=194736970]
+collision_mask = 2
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Cantuna/InteractionDetector" unique_id=1566558208]
+shape = SubResource("RectangleShape2D_cd40g")
+
+[node name="HUD" type="CanvasLayer" parent="." unique_id=1668612267]
+
+[node name="Progress" type="ProgressBar" parent="HUD" unique_id=632427163]
+unique_name_in_owner = true
+offset_right = 4.0
+offset_bottom = 27.0
+metadata/_edit_use_anchors_ = true
+
+[node name="ProgressLabel" type="Label" parent="HUD" unique_id=1502012369]
+unique_name_in_owner = true
+offset_right = 40.0
+offset_bottom = 23.0
+
+[node name="HintLabel" type="Label" parent="HUD" unique_id=917511611]
+unique_name_in_owner = true
+offset_right = 40.0
+offset_bottom = 23.0
